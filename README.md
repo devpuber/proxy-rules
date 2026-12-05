@@ -1,1 +1,1 @@
-# proxy-rule-bybit
+# proxy-rules
